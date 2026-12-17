@@ -1,0 +1,5 @@
+Repo49 test evidence
+Command: .ci/run-tests.sh
+Result: PASS — 13/13 tests; compileall PASS.
+Coverage: quorum met/insufficient, stale/future approvals, digest mismatch, duplicate/unknown approver, nonce replay/duplication, expired/revoked proposal, strict schema, invalid quorum.
+All identities and approvals are synthetic labels; no keys or signatures.
